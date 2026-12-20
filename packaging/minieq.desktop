@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MiniEQ
+GenericName=Equalizer
+Comment=System-wide equalizer, loudness booster and concert-hall reverb
+Exec=@EXEC@
+Icon=multimedia-volume-control
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+Keywords=equalizer;volume;boost;audio;reverb;
+StartupNotify=false
